@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width,initial-scale=1">
+    <title>Login | AI Traffic Management</title>
+    <link rel="stylesheet" href="css/styles.css">
+</head>
+
+<body>
+    <div class="auth">
+        <div class="auth-card">
+            <div class="brand">
+                <div class="logo">🚦</div>
+                <h1>AI-Based Traffic Management and Accident Response System</h1>
+            </div>
+            <div id="msg"></div>
+            <form id="loginForm" novalidate>
+                <label>Email</label><input name="email" type="email" placeholder="you@example.com"
+                    autocomplete="username">
+                <div class="err" id="eEmail"></div>
+                <label>Password</label>
+                <div class="field"><input name="password" id="pw" type="password" placeholder="Password"
+                        autocomplete="current-password"><button type="button" class="eye" data-for="pw">👁</button>
+                </div>
+                <div class="err" id="ePass"></div>
+                <label>Role</label><select name="role">
+                    <option value="">Select role</option>
+                    <option>Traffic Administrator</option>
+                    <option>Emergency Operator</option>
+                </select>
+                <div class="err" id="eRole"></div>
+                <div class="row"><label><input type="checkbox" name="remember"> Remember me</label><a href="#"
+                        id="forgotLink">Forgot password?</a></div>
+                <button class="btn cyan full">Sign In</button>
+            </form>
+            <form id="forgot" hidden novalidate><label>Enter your email to reset password</label><input name="femail"
+                    type="email">
+                <div class="err" id="eF"></div><button class="btn full">Send Reset Link (demo)</button>
+            </form>
+            <p class="center">New here? <a href="pages/register.html">Create Account</a></p>
+            <p class="hint">Demo accounts (password <b>Demo@123</b>):<br>admin@demo.com → Traffic
+                Administrator<br>operator@demo.com → Emergency Operator</p>
+        </div>
+    </div>
+    <script src="js/auth.js"></script>
+    <script src="js/login.js"></script>
+</body>
+
+</html>
